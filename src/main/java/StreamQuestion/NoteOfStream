@@ -1,0 +1,3 @@
+map() → transforms each element into another element.
+flatMap() → transforms each element into a stream or collection of elements and then flattens them into one stream.
+---
