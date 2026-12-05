@@ -144,6 +144,16 @@ public class OptionalClassesQuestionNotes {
 		Optional<String> name111 = Optional.ofNullable(null);
 		System.out.println(name111.orElse("Default Name"));
 		
+		//orElse()
+		//Because orElse() evaluates its argument immediately, before calling the method.
+		//This is called eager evaluation.
+		
+		//orElseGet()
+		//Because orElseGet() executes the Supplier only when the Optional is empty.
+		//This is called lazy evaluation.
+		
+		//	orElse() → Default value is evaluated every time.
+		//	orElseGet() → Default value is evaluated only when Optional is empty.
 		
 //		Method	      		Purpose
 //		isPresent()			->	Checks whether value exists

@@ -58,8 +58,8 @@ public class LCSArrayPrint {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		//int[] arr = {5,4,11,1,16,8};
-		int[] arr = {40 ,31 ,22 ,77 ,42 ,91 ,41 ,63 ,64 ,49 ,15 ,59, 65, 52, 52, 14, 51, 24, 17, 42 ,50 ,19 ,78 ,55, 80 ,40 ,72 ,66 ,74, 22};
+		int[] arr = {5,4,11,1,16,8};
+		//int[] arr = {40 ,31 ,22 ,77 ,42 ,91 ,41 ,63 ,64 ,49 ,15 ,59, 65, 52, 52, 14, 51, 24, 17, 42 ,50 ,19 ,78 ,55, 80 ,40 ,72 ,66 ,74, 22};
 		int n = arr.length;
 		fTabulation(arr,n);
 		fTabulationPrintLIS(arr,n);
