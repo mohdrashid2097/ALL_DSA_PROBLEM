@@ -19,6 +19,9 @@ public class FastFail_Iteratos {
 			
 				for(Map.Entry<String, Integer> entry : map.entrySet()) {
 					System.out.println(entry.getKey()+" : "+entry.getValue());
+					if(entry.getValue() ==10) {
+						map.put("d", 40);
+					}
 				}
 		};
 		
@@ -27,9 +30,9 @@ public class FastFail_Iteratos {
 		};
 		
 		Thread t1 = new Thread(r1);
-		Thread t2 = new Thread(r2);
+		//Thread t2 = new Thread(r2);
 		t1.start();
-		t2.start();
+		//t2.start();
 		
 //		// This is the example of ConcurrentHashMap
 //		ConcurrentHashMap<String, Integer> cmap = new ConcurrentHashMap<String, Integer>();
