@@ -87,6 +87,8 @@ public class MapStreamQuestion {
         Entry<String,Integer> maxEntry = max.entrySet().stream()
         		.max(Map.Entry.comparingByValue()).orElseThrow(()-> new NoSuchElementException("map is empty:"));
         
+        Entry<String,Integer> maxEntry1 = max.entrySet().stream()
+        		.max(Map.Entry.comparingByValue()).get();
         //System.out.println("Max Key: "+maxEntry.getKey()+" "+"Max value: "+maxEntry.getValue());
         
         //find min value

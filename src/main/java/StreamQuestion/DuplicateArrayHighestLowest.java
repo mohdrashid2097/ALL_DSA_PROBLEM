@@ -17,9 +17,11 @@ public class DuplicateArrayHighestLowest {
 		// Interview Question
 		String str = "AAABCDDEEFA";  //output : #3ABC#2D#2EFA
 		
-		Map<Character,Long> freqMap = str.chars().mapToObj(c->(char)c).collect(Collectors.groupingBy(c->c, LinkedHashMap::new, Collectors.counting()));
+		Map<Character,Long> freqMap = str.chars().mapToObj(c->(char)c).collect(Collectors.groupingBy(c->c, 
+				LinkedHashMap::new, Collectors.counting()));
 		
-		String decodedAns = freqMap.entrySet().stream().map(e-> e.getValue() > 1 ?"#"+e.getValue()+e.getKey():String.valueOf(e.getKey())).collect(
+		String decodedAns = freqMap.entrySet().stream().map(e-> e.getValue() > 1 ?"#"+e.getValue()+e.getKey():String.valueOf(e.getKey()))
+				.collect(
 				Collectors.joining());
 		
 		//System.out.println("Decoded String: "+decodedAns);

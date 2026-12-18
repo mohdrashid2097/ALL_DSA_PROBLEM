@@ -168,6 +168,24 @@ public class StringStreamQuestions {
 		  System.out.println("Word with min length way2: "+word3);
 		  
 		  
+		  	String str = "Hello Mohd Rashid";
+			List<String> ll = Arrays.asList(str.split(" "));
+			
+			String ans1 = IntStream.rangeClosed(1, ll.size()).mapToObj(i->ll.get(ll.size()-i)).map(word->new StringBuilder(word).reverse()).collect(Collectors.joining(" "));
+			System.out.println("Answer: "+ans1);
+			String ans11 = ll.stream().map(word->{
+				char[] arr = word.toCharArray();
+				StringBuilder res = new StringBuilder();
+				int n = arr.length-1;
+				for(int i=n;i>=0;i--) {
+					res.append(arr[i]);
+				}
+				return res.toString();
+			}).collect(Collectors.joining(" "));
+			
+			System.out.println("Answer: "+ans11);
+		  
+		  
 	}
 
 }
