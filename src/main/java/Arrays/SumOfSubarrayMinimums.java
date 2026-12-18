@@ -1,6 +1,7 @@
 package Arrays;
 
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
 
 public class SumOfSubarrayMinimums {
@@ -14,7 +15,10 @@ public class SumOfSubarrayMinimums {
 			for(int j=i;j<arr.length;j++) {
 				ll2.add(arr[j]);
 				
-				int min = ll2.stream().mapToInt(Integer::intValue).min().orElseThrow();
+				//  ll2.sort(Comparator.naturalOrder());
+				// int  min = ll2.get(0);
+				
+				int min = ll2.stream().mapToInt(Integer::intValue).min().orElseThrow(); 
 				totalSum += min;
 			}
 			ll2.clear();
