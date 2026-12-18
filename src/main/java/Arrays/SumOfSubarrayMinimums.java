@@ -33,7 +33,7 @@ public class SumOfSubarrayMinimums {
 		//Since the answer may be large, return the answer modulo 109 + 7.
 		
 		//Explanation: 
-		//Subarrays are [3], [1], [2], [4], [3,1], [1,2], [2,4], [3,1,2], [1,2,4], [3,1,2,4]. 
+		//Sub arrays are [3], [1], [2], [4], [3,1], [1,2], [2,4], [3,1,2], [1,2,4], [3,1,2,4]. 
 		//Minimums are 3, 1, 2, 4, 1, 1, 2, 1, 1, 1.
 		//Sum is 17.
 		
