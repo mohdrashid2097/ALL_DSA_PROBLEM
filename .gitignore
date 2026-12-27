@@ -1,1 +1,10 @@
-/target/
+# Maven build directory
+target/
+
+# Compiled Java files
+*.class
+
+# Eclipse files (optional)
+.classpath
+.project
+.settings/
